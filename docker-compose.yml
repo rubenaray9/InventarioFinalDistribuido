@@ -1,0 +1,21 @@
+services:
+  inventario-backend:
+    build:
+      context: ./backend
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./backend:/app
+
+  inventario-frontend:
+    build:
+      context: ./inventario-frontend
+    ports:
+      - "8080:3000"
+    volumes:
+      - ./inventario-frontend:/app
+      - /app/node_modules
+    depends_on:
+      - inventario-backend
+    env_file:
+      - ./.env

@@ -1,0 +1,290 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #282c34;
+  color: white;
+}
+
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+}
+
+/* Estilos para el contenedor de login */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #282c34;
+}
+
+.login-container h1 {
+  font-size: 2.5em;
+  color: #61dafb;
+}
+
+.login-container form {
+  display: flex;
+  flex-direction: column;
+  background-color: #383c44;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 300px;
+}
+
+.login-container input {
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #555;
+  border-radius: 5px;
+  background-color: #444;
+  color: white;
+  font-size: 1em;
+}
+
+.login-container input::placeholder {
+  color: #aaa;
+}
+
+.login-container button {
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #61dafb;
+  color: #282c34;
+  font-size: 1.2em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-container button:hover {
+  background-color: #4da4c0;
+}
+
+/* Estilos para el menú */
+.menu-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #282c34;
+}
+
+.menu-container h1 {
+  color: #61dafb;
+  margin-bottom: 40px;
+}
+
+.menu-container button {
+  width: 250px;
+  padding: 15px;
+  margin: 10px 0;
+  font-size: 1.1em;
+  background-color: #383c44;
+  color: white;
+  border: 1px solid #555;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.menu-container button:hover {
+  background-color: #444;
+}
+
+/* Estilos para el contenedor de la aplicación */
+.app-container {
+  padding: 20px;
+  text-align: center;
+}
+
+/* Estilos para el formulario de ingreso de equipos */
+.add-item-form {
+  background-color: #383c44;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin: 20px auto;
+  max-width: 800px;
+  text-align: left;
+}
+
+.add-item-form h2 {
+  color: #61dafb;
+  border-bottom: 2px solid #61dafb;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+/* Centra el título del formulario de ingreso */
+.inventory-app-container h1 {
+  text-align: center;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Alineación corregida para los campos del formulario */
+.form-field {
+  display: flex;
+  align-items: center; /* Alinea verticalmente los elementos */
+  gap: 15px;
+}
+
+.form-field label {
+  min-width: 150px;
+  text-align: right;
+  font-weight: bold;
+}
+
+.form-field input[type="text"],
+.form-field input[type="number"] {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #555;
+  border-radius: 5px;
+  background-color: #444;
+  color: white;
+}
+
+.form-field input::placeholder {
+  color: #888;
+}
+
+/* Corregimos la alineación de las opciones de radio */
+.radio-group {
+  display: flex;
+  align-items: center; /* Esto alinea el texto y el botón de radio verticalmente */
+  gap: 20px;
+}
+
+.radio-group label {
+  min-width: unset; /* Reinicia el ancho mínimo para las etiquetas de radio */
+  text-align: left; /* Alinea el texto a la izquierda */
+  font-weight: normal; /* Elimina la negrita para el texto de las opciones de radio */
+  margin-left: -10px; /* Reduce el espacio entre el radio button y la palabra */
+}
+
+
+.radio-group input[type="radio"] {
+  margin: 0; /* Elimina cualquier margen predeterminado */
+}
+
+.add-item-form button {
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #61dafb;
+  color: #282c34;
+  font-size: 1.2em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 30px;
+  width: 200px;
+}
+
+.add-item-form button:hover {
+  background-color: #4da4c0;
+}
+
+/* Estilos para el contenedor de la aplicación */
+.inventory-app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Estilos para el contenedor de botones en los formularios (Ingresar, Consultar, etc) */
+.button-group {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 20px;
+  width: 100%;
+  max-width: 800px;
+}
+
+/* Estilos para los botones específicos del formulario de ingreso */
+.button-group .back-button, .button-group .logout-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  flex: 1;
+  max-width: 150px;
+}
+
+.button-group .back-button {
+  background-color: #555;
+}
+
+.button-group .logout-button {
+  background-color: #ff6347;
+}
+
+.button-group .back-button:hover {
+  background-color: #777;
+}
+
+.button-group .logout-button:hover {
+  background-color: #e5533d;
+}
+
+.inventory-list {
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #383c44;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.inventory-list h2 {
+  color: #61dafb;
+}
+
+.inventory-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.inventory-list li {
+  background-color: #444;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  text-align: left;
+}
+
+/* Regla FINAL para el botón "Cerrar Sesión" en el menú, para que herede el ancho de 250px y el color. */
+.menu-container .logout-button {
+  width: 250px;
+  background-color: #ff6347;
+}
+
+/* Estilo para el hover del botón de cerrar sesión en el menú */
+.menu-container .logout-button:hover {
+  background-color: #e5533d;
+}
